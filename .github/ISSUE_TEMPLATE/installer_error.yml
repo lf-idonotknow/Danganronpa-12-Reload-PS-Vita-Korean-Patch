@@ -1,0 +1,11 @@
+name: 설치 오류 코드
+description: 설치기에서 복사한 코드 한 줄로 제보합니다.
+title: "[설치 오류] 설치 중단"
+body:
+  - type: input
+    id: code
+    attributes:
+      label: 진단 코드
+      description: 오류 창에서 [코드 복사]를 누른 뒤 여기에 붙여넣어 주세요.
+    validations:
+      required: true

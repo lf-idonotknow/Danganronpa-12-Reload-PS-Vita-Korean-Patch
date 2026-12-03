@@ -4,10 +4,12 @@
 
 **[0.9.0 패치 받기](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/releases/tag/v0.9.0)** · **[오류·번역 제보](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/issues/new/choose)**
 
-**2026-12-02 설치기 수정 2(r2)** · 지원하는 비타 원본에서 패치에 필요한 파일을 자동으로 읽습니다. 게임 폴더에 추가 폴더가 있거나 패치에 쓰이지 않는 파일이 없어도 설치할 수 있습니다. 전자 설명서 원본이 빠진 경우 게임 한글 패치를 설치한 뒤 설명서가 제외됐다고 표시합니다.
+**2026-12-03 설치기 수정 3 (r3)** · 비타 원본에 암호화된 파일과 이미 복호화된 파일이 섞여 있어도 설치기가 자동으로 읽습니다.
 
-- **처음 받는 분:** [설치기 수정 2 전체 묶음](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/releases/download/v0.9.0/Danganronpa-12-Reload-PS-Vita-Korean-Patch-0.9.0-r2-win-x64.zip)
-- **기존 0.9.0을 받은 분:** [설치기만 교체](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/releases/download/v0.9.0/Danganronpa-12-Reload-PS-Vita-Korean-Patch-0.9.0-r2-installer-only.zip). 기존 설치기를 닫고 ZIP 안의 파일을 기존 `patch-data.zip`이 있는 폴더에 풀어 덮어쓰세요. 실행 창 제목에 **설치기 수정 2**가 표시되면 교체된 것입니다.
+- **처음 받는 분**은 [전체 묶음](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/releases/download/v0.9.0/Danganronpa-12-Reload-PS-Vita-Korean-Patch-0.9.0-r3-win-x64.zip)을 받고 PC에서 **모두 압축 풀기**를 선택하세요.
+- **기존 0.9.0 이용자**는 [설치기 교체 파일](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/releases/download/v0.9.0/Danganronpa-12-Reload-PS-Vita-Korean-Patch-0.9.0-r3-installer-only.zip)만 받으시면 됩니다. 설치기를 닫고 기존 `patch-data.zip`이 있는 폴더에 압축을 풀어 덮어쓰세요. 실행 창 제목에 **설치기 수정 3**이 표시됩니다.
+
+설치가 멈추면 오류 창에서 **코드 복사**를 누른 뒤 기존 댓글이나 [설치 오류 제보](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/issues/new?template=installer_error.yml)에 한 줄을 붙여넣어 주세요.
 
 ## 한글화 내용
 
@@ -25,7 +27,7 @@ PC에 다음 Microsoft Visual C++ 실행 구성 요소를 설치해 주세요. �
 - **최신 Visual C++ v14 x64** · `MSVCP140.dll`, `VCRUNTIME140.dll` 계열 실행에 필요합니다. [Microsoft 공식 설치 파일](https://aka.ms/vc14/vc_redist.x64.exe)
 - **Visual C++ 2012 Update 4 x64** · 복호화 도구의 `MSVCP110.dll`, `MSVCR110.dll` 실행에 필요합니다. 다운로드 목록에서 **vcredist_x64.exe**를 선택하세요. [Microsoft 공식 다운로드](https://www.microsoft.com/en-us/download/details.aspx?id=30679)
 
-위의 **설치기 수정 1 전체 묶음**을 받고, PC 폴더에 **모두 압축 풀기**를 하세요. 압축을 푼 폴더에서 `Danganronpa12KoreanPatch.exe`를 엽니다. 첫 설치 때 필요한 도구를 받으려면 인터넷에 연결되어 있어야 합니다. PC에는 15GB 정도, 실기로 복사할 저장소에는 4GB 정도의 여유 공간을 확보해 주세요.
+위의 **전체 묶음**을 받고, PC 폴더에 **모두 압축 풀기**를 하세요. 압축을 푼 폴더에서 `Danganronpa12KoreanPatch.exe`를 엽니다. 첫 설치 때 필요한 도구를 받으려면 인터넷에 연결되어 있어야 합니다. PC에는 15GB 정도, 실기로 복사할 저장소에는 4GB 정도의 여유 공간을 확보해 주세요.
 
 | 플레이 환경 | 설치기에서 선택할 항목 |
 | --- | --- |
@@ -53,14 +55,15 @@ Windows Vita3K의 일반 설치에서 기본판과 업데이트가 합쳐진 상
 
 Vita TV는 USB 모드 없이 **VitaShell의 FTP 전송**이나 **SD카드 직접 연결**로 진행할 수 있습니다.
 
-1. NoNpDrm와 rePatch가 활성화된 비타에서 일본판 게임을 한 번 실행하고 완전히 닫으세요. NoNpDrm가 게임 라이선스 사본을 `ux0:nonpdrm/license/app/PCSG00202`에 만듭니다.
-2. FTP로 복사할 경우 PC에 `원본백업` 폴더를 만들고, 아래처럼 세 폴더를 **같은 구조로** 복사하세요. `patch`는 공식 업데이트가 설치된 경우에만 복사합니다. `license/app`의 계정용 라이선스만 복사하면 PC에서 사용할 수 없으므로 `nonpdrm` 경로를 확인하세요.
+1. NoNpDrm와 rePatch가 활성화된 비타에서 일본판 게임을 한 번 실행하고 완전히 닫으세요. USB나 SD카드로 저장소를 직접 연결하면 설치기가 게임 파일과 해당 게임의 라이선스를 함께 찾습니다.
+2. FTP로 복사할 경우 PC에 `원본백업` 폴더를 만들고 비타에 있는 폴더를 아래와 같은 구조로 복사하세요. `patch`는 공식 업데이트를 설치한 경우에만 복사합니다.
 
    ```text
    원본백업/
      app/PCSG00202/                    ← ux0:app/PCSG00202 전체
      patch/PCSG00202/                  ← ux0:patch/PCSG00202 전체 (업데이트 사용 시)
-     nonpdrm/license/app/PCSG00202/     ← 같은 위치의 라이선스 폴더 전체
+     nonpdrm/license/app/PCSG00202/     ← 비타에 있을 때
+     license/app/PCSG00202/             ← 비타에 있을 때
    ```
 
 3. **실기용 패치 폴더만 만들기**를 누르고 **원본백업** 폴더를 선택하세요. SD카드를 직접 연결했다면 복사 대신 카드의 **최상위 위치**를 선택할 수 있습니다. 이어서 결과를 저장할 **PC 폴더**를 고릅니다. 복호화는 설치기가 PC에서 자동으로 처리합니다.
@@ -69,7 +72,7 @@ Vita TV는 USB 모드 없이 **VitaShell의 FTP 전송**이나 **SD카드 직접
 ### 설치가 잘 안 될 때
 
 - **MSVCP140.dll·VCRUNTIME140.dll·MSVCP110.dll·MSVCR110.dll이 없다고 할 때** · 위의 Visual C++ 실행 구성 요소 두 종류를 설치하거나 복구한 뒤 패치 설치기를 다시 여세요. DLL 누락 창 다음에 나오는 **게임 원본을 PC에서 복호화하지 못했습니다** 메시지도 도구 실행 실패에 따라 표시될 수 있습니다.
-- **복호화에 실패할 때** · 위에서 **설치기 수정 2**를 받아 다시 실행해 주세요. 같은 문제가 계속되면 오류 화면 한 장을 [오류 제보](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/issues/new/choose)에 올려 주세요.
+- **설치 중단 원인 창이 뜰 때** · **코드 복사**를 누르고 [설치 오류 제보](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/issues/new?template=installer_error.yml)에 붙여넣어 주세요.
 - **Vita3K에서 첫 교실 조사가 진행되지 않을 때** · 게임을 종료하고 **Settings → Graphics**(구형 화면은 **Configuration → Settings → GPU**)에서 **Disable Surface Sync**를 끄고 저장한 뒤 다시 실행하세요. 게임별 설정이 있으면 단간론파의 **Custom Config**에서 바꿔 주세요. [Windows·Android 설정 경로](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/issues/1#issuecomment-6729615380)
 - **비타를 못 찾을 때** · VitaShell 화면에 USB 연결 상태가 표시되는지, PC에 USB 드라이브가 보이는지, **USB device**가 게임이 설치된 저장소인지 확인하세요.
 - **패치 데이터를 못 찾을 때** · ZIP을 모두 풀고 실행 파일과 `patch-data.zip`이 같은 폴더에 있는지 확인하세요.
@@ -81,9 +84,11 @@ Vita TV는 USB 모드 없이 **VitaShell의 FTP 전송**이나 **SD카드 직접
 
 실기에서 공식 업데이트 `01.01` 상태의 USB 설치를 확인했습니다. Windows에서 기본판과 업데이트판에 대한 패치 파일 생성을 확인했습니다. Vita3K에서는 두 판본의 합본 메뉴와 1·2편 초반 한글 대사 진행을 확인했습니다. 실기 게임 실행과 전체 진행은 제보를 받고 있습니다.
 
-설치기 수정 2는 Windows에서 암호화 원본의 패치 파일 생성과 해시를 검증했습니다. 추가 폴더가 있는 기본판, 공식 업데이트 적용판, 전자 설명서 원본이 없는 기본판을 각각 시험했습니다.
+설치기 수정 3은 Windows에서 기본판 40개 파일과 공식 업데이트판 41개 파일의 설치 결과를 검증했습니다. 실기 본체에서의 수정 3 동작은 아직 확인 전입니다.
 
 ## 제보
+
+설치 오류 창이 표시됐으면 [설치 오류 제보](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/issues/new?template=installer_error.yml)에 복사한 코드 한 줄을 붙여넣어 주세요.
 
 [오류·번역 제보](https://github.com/lf-idonotknow/Danganronpa-12-Reload-PS-Vita-Korean-Patch/issues/new/choose)에서 실기 또는 Vita3K, 기본판 또는 업데이트판, 1편 또는 2편, 문제가 생긴 장면을 함께 적어 주세요. 화면 사진이나 오류 메시지가 있으면 첨부해 주세요.
 
